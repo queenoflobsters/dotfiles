@@ -11,7 +11,7 @@
 -- ░▀▄█▒█▄▄░▀▄▀▒█▄█░█▀█▒█▄▄▒▄██
 
 Terminal    = "foot"
-FileManager = "dolphin"
+FileManager = "luciole"
 Browser     = "librewolf"
 
 -- noctalia ipc
