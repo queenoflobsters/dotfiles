@@ -93,3 +93,7 @@
 # Monitor Scaling
 !.config/xsettingsd
 !.config/xsettingsd/xsettingsd-hyprland.conf
+
+# xdg desktop portal options
+!.config/xdg-desktop-portal
+!.config/xdg-desktop-portal/*
