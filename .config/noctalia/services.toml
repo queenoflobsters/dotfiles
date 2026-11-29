@@ -4,5 +4,8 @@ enable_overdrive = true
 [brightness]
 enable_ddcutil = true
 
-[idle]
+[idle.behavior.lock]
+enabled = false
+
+[idle.behavior.screen-off]
 enabled = false
