@@ -91,7 +91,6 @@
 !.config/mullrun/*
 
 # Monitor Scaling
-!.config/xsettingsd
 !.config/xsettingsd/xsettingsd-hyprland.conf
 
 # xdg desktop portal options
