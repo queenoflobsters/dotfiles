@@ -23,6 +23,10 @@ hl.bind(MainMod .. Shift .. "T", hl.dsp.exec_cmd(Ipc .. "panel-toggle noctalia/t
 hl.bind(MainMod .. Shift .. "Z", hl.dsp.exec_cmd(Ipc .. "panel-toggle noctalia/wallpaper_depth:manager"))
 hl.bind(Alt .. "Tab", hl.dsp.exec_cmd(Ipc .. "window-switcher"))
 hl.bind(MainMod .. "Tab", function() hl.plugin.hyprexpo.expo("toggle") end)
+hl.bind(MainMod .. Alt .. "P", hl.dsp.exec_cmd(Ipc .. "panel-toggle icefish/phone-connect:details"))
+hl.bind(MainMod .. Shift .. "S", hl.dsp.exec_cmd(Ipc .. "screenshot-region"))
+hl.bind(MainMod .. Shift .. Alt .. "S", hl.dsp.exec_cmd(Ipc .. "screenshot-fullscreen"))
+hl.bind(MainMod .. Ctrl .. Shift .. "S", hl.dsp.exec_cmd(Ipc .. "screenshot-window"))
 
 if hl.plugin.hyprexpo ~= nil then
   hl.bind(MainMod .. Shift .. "S", hl.plugin.hyprcapture.open)
@@ -117,6 +121,7 @@ hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(Ipc .. "brightness-down current
 hl.bind(MainMod .. Shift .. "bracketleft", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
 hl.bind(MainMod .. "P", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind(MainMod .. Shift .. "bracketright", hl.dsp.exec_cmd("playerctl next"), { locked = true })
+
 hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })

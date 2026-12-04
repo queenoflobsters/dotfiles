@@ -2,6 +2,7 @@
 enabled = [
   "noctalia/timer",
   "noctalia/wallpaper_depth",
+  "icefish/phone-connect"
 ]
 auto_update = "all"
 
