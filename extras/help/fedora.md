@@ -26,6 +26,8 @@ systemctl --user reset-failed
 
 ```
 
+### Failed unit detected : dbus-_3a1.2-org.kde.KSplash@1.service 
+
 ### Hyprland plugins
 ```bash
 hyprpm update

@@ -96,3 +96,11 @@
 # xdg desktop portal options
 !.config/xdg-desktop-portal
 !.config/xdg-desktop-portal/*
+
+# systemd foot configuration
+!.config/systemd/
+.config/systemd/*
+!.config/systemd/user/
+.config/systemd/user/*
+!.config/systemd/user/app-foot@.service.d/
+!.config/systemd/user/app-foot@.service.d/*
