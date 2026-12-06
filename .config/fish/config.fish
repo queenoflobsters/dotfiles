@@ -43,6 +43,11 @@ if status is-interactive
     set -g fish_color_escape 93D4E0
     set -g fish_color_autosuggestion 949699
 
+    # Helix alias
+    if not command -q hx; and command -q helix
+        alias hx helix
+    end
+
     # prompt.
     if type -q starship >/dev/null 2>&1
         starship init fish | source
@@ -74,6 +79,5 @@ if status is-interactive
     end
 
 end
-
 
 fish_add_path /home/gaybe/.spicetify
