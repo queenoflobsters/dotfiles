@@ -28,6 +28,7 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("QT_AUTO_SCREEN_SCALE_FACTOR", "1")
 hl.env("QT_ENABLE_HIGHDPI_SCALING", "1")
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("GTK_USE_PORTAL", "1")
 
 
 
