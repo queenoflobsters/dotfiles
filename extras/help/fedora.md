@@ -46,3 +46,8 @@ sudo dnf install rpm-build rpmdevtools
 rpmbuild --rebuild lua-5.5.*.fc45.src.rpm
 sudo dnf install ~/rpmbuild/RPMS/x86_64/<corresponding>
 ```
+
+### Enable passwordless sync for greeter
+```bash
+sudo noctalia-greeter passwordless-sync enable gaybe
+```
