@@ -40,10 +40,10 @@ hl.on("monitor.removed", configure_workspaces)
 hl.on("config.reloaded", configure_workspaces)
 
 -- Special
-hl.workspace_rule({workspace = "special:Music", gaps_in = SPECIAL_GAPS_IN, gaps_out = SPECIAL_GAPS_OUT})
-hl.workspace_rule({workspace = "special:Sysmon", gaps_in = SPECIAL_GAPS_IN, gaps_out = SPECIAL_GAPS_OUT})
-hl.workspace_rule({workspace = "special:Explorer", gaps_in = SPECIAL_GAPS_IN, gaps_out = SPECIAL_GAPS_OUT})
-hl.workspace_rule({workspace = "special:Torrent", gaps_in = SPECIAL_GAPS_IN, gaps_out = SPECIAL_GAPS_OUT})
+hl.workspace_rule({workspace = "special:Music"})
+hl.workspace_rule({workspace = "special:Sysmon"})
+hl.workspace_rule({workspace = "special:Explorer"})
+hl.workspace_rule({workspace = "special:Torrent"})
 
 
 
@@ -51,7 +51,7 @@ hl.on("workspace.created", function(ws)
     if not ws.is_empty then return end
 
     local special_apps = {
-        ["special:Music"] = "spotifast",
+        ["special:Music"] = "flatpak run com.spotify.Client",
         ["special:Sysmon"] = "plasma-systemmonitor",
         ["special:Explorer"] = "luciole",
         ["special:Torrent"] = "fish -c mischievous",
