@@ -1,26 +1,25 @@
+# Install with :
+# julia --project=@lsp --startup-file=no -e 'using Pkg; Pkg.add("LanguageServer")'
+[language-server.julia]
+command = "julia"
+timeout = 60
+args = [
+  "--project=@lsp",
+  "--startup-file=no",
+  "--history-file=no",
+  "--quiet",
+  "-e",
+  "using LanguageServer; runserver()"
+]
+
 [[language]]
 name = "julia"
-language-servers = [ "julia-lsp" ]
-roots = ["Project.toml", "Manifest.toml", ".git"]
+# Helix already defaults to:
+#   roots = ["Manifest.toml", "Project.toml"]
+#   language-servers = ["julia"]
+# Uncomment for format-on-save (first save can briefly stall):
+# auto-format = true
 
-[language-server.julia-lsp]
-### IF NORMAL PKG LSP IS WORKING
-# mkdir -p ~/.julia/environments/helix-lsp
-# julia --project=~/.julia/environments/helix-lsp -e 'using Pkg; Pkg.add(["LanguageServer", "SymbolServer", "JuliaFormatter"])'
-
-### IF YOU NEED TO PULL FROM GITHUB
-# mkdir -p ~/.julia/environments/helix-lsp
-# julia --project=@helix-lsp -e 'using Pkg; Pkg.add(url="https://github.com/julia-vscode/LanguageServer.jl"); Pkg.add(url="https://github.com/julia-vscode/SymbolServer.jl"); Pkg.add("JuliaFormatter"); Pkg.precompile()'
-
-command = "julia"
-args = [
-    "--startup-file=no",
-    "--history-file=no",
-    "--project=@helix-lsp", 
-    "--sysimage", "/home/gaybe/.julia/environments/helix-lsp/JuliaLSP.so", # WHEN DOING SYSIMAGE ONLY
-    "-e", "using LanguageServer; runserver()"
-    # julia --startup-file=no --history-file=no --project=@helix-lsp -e 'using LanguageServer; runserver()'
-]
 
 [language-server.emmet-lsp]
 command = "emmet-language-server"
