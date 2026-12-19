@@ -1,19 +1,16 @@
 # Hehehe I stole this from Ryoku's repo
 
-if test -d $HOME/.local/bin
-    fish_add_path $HOME/.local/bin
-end
+set -l dirs_to_path \
+    "$HOME/.local/bin" \
+    "$HOME/.cargo/bin" \
+    "$HOME/.opencode/bin" \
+    "$HOME/.julia/bin" \
+    "/opt/Jackett"
 
-if test -d $HOME/.cargo/bin
-    fish_add_path $HOME/.cargo/bin
-end
-
-if test -d $HOME/.opencode
-    fish_add_path /home/gaybe/.opencode/bin
-end
-
-if test -d /opt/Jackett
-    fish_add_path /opt/Jackett
+for dir in $dirs_to_path
+    if test -d "$dir"
+        fish_add_path "$dir"
+    end
 end
 
 # point `go install` and `cargo install` at ~/.local/bin, and keep an existing
