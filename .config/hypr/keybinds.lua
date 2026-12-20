@@ -7,7 +7,6 @@ Alt = "ALT +"
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 
-
 -- Start applications
 hl.bind(MainMod .. "Return", hl.dsp.exec_cmd(Terminal))
 hl.bind(MainMod .. "Q", hl.dsp.exec_cmd(Browser))
@@ -27,11 +26,11 @@ hl.bind(MainMod .. Alt .. "P", hl.dsp.exec_cmd(Ipc .. "panel-toggle icefish/phon
 hl.bind(MainMod .. Shift .. "S", hl.dsp.exec_cmd(Ipc .. "screenshot-region"))
 hl.bind(MainMod .. Shift .. Alt .. "S", hl.dsp.exec_cmd(Ipc .. "screenshot-fullscreen"))
 hl.bind(MainMod .. Ctrl .. Shift .. "S", hl.dsp.exec_cmd(Ipc .. "screenshot-window"))
+hl.bind(MainMod .. "B", hl.dsp.exec_cmd(Ipc .. "power-cycle"))
 
 if hl.plugin.hyprexpo ~= nil then
   hl.bind(MainMod .. Shift .. "S", hl.plugin.hyprcapture.open)
 end
-
 
 -- Send a graceful request to close the window
 hl.bind(MainMod .. "C", hl.dsp.window.close())
