@@ -51,10 +51,10 @@ hl.on("workspace.created", function(ws)
     if not ws.is_empty then return end
 
     local special_apps = {
-        ["special:Music"] = "flatpak run com.spotify.Client",
-        ["special:Sysmon"] = "plasma-systemmonitor",
-        ["special:Explorer"] = "luciole",
-        ["special:Torrent"] = "fish -c mischievous",
+        ["special:Music"] = Spotify,
+        ["special:Sysmon"] = SystemMonitor,
+        ["special:Explorer"] = FileManager,
+        ["special:Torrent"] = TorrentClient,
     }
 
     local cmd = special_apps[ws.name]

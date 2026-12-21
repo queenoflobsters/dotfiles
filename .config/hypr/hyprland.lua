@@ -10,9 +10,13 @@
 -- ░▄▀▒░█▒░░▄▀▄░██▄▒▄▀▄░█▒░░▄▀▀
 -- ░▀▄█▒█▄▄░▀▄▀▒█▄█░█▀█▒█▄▄▒▄██
 
-Terminal    = "foot"
-FileManager = "luciole"
-Browser     = "librewolf"
+Terminal      = "~/.config/fish/functions/foot-cwd.fish"
+FileManager   = "luciole"
+Browser       = "librewolf"
+Spotify       = "flatpak run com.spotify.Client"
+SystemMonitor = "plasma-systemmonitor"
+Mischievous   = "~/.config/fish/functions/mischievous.fish"
+
 
 -- noctalia ipc
 Ipc = "noctalia msg "
